@@ -1,0 +1,1863 @@
+{
+  "studio": [
+    {
+      "title": "Queen",
+      "slug": "queen",
+      "year": 1973,
+      "label": "EMI",
+      "image": "Queen_Queen.png"
+    },
+    {
+      "title": "Queen II",
+      "slug": "queen-ii",
+      "year": 1974,
+      "label": "EMI",
+      "image": "Queen_Queen_II.jpg"
+    },
+    {
+      "title": "Sheer Heart Attack",
+      "slug": "sheer-heart-attack",
+      "year": 1974,
+      "label": "EMI",
+      "image": "Queen_Sheer_Heart_Attack.png"
+    },
+    {
+      "title": "A Night at the Opera",
+      "slug": "a-night-at-the-opera",
+      "year": 1975,
+      "label": "EMI",
+      "image": "Queen_A_Night_At_The_Opera.png"
+    },
+    {
+      "title": "A Day at the Races",
+      "slug": "a-day-at-the-races",
+      "year": 1976,
+      "label": "EMI",
+      "image": "Queen_A_Day_at_the_Races.jpg"
+    },
+    {
+      "title": "News of the World",
+      "slug": "news-of-the-world",
+      "year": 1977,
+      "label": "EMI",
+      "image": "Queen_News_Of_The_World.png"
+    },
+    {
+      "title": "Jazz",
+      "slug": "jazz",
+      "year": 1978,
+      "label": "EMI",
+      "image": "Queen_Jazz.png"
+    },
+    {
+      "title": "The Game",
+      "slug": "the-game",
+      "year": 1980,
+      "label": "EMI",
+      "image": "Queen_The_Game.png"
+    },
+    {
+      "title": "Flash Gordon Soundtrack",
+      "slug": "flash-gordon-soundtrack",
+      "year": 1980,
+      "label": "EMI",
+      "image": "Queen_Flash_Gordon.png"
+    },
+    {
+      "title": "Hot Space",
+      "slug": "hot-space",
+      "year": 1982,
+      "label": "EMI",
+      "image": "Queen_Hot_Space.png"
+    },
+    {
+      "title": "The Works",
+      "slug": "the-works",
+      "year": 1984,
+      "label": "EMI",
+      "image": "Queen_The_Works.png"
+    },
+    {
+      "title": "A Kind of Magic",
+      "slug": "a-kind-of-magic",
+      "year": 1986,
+      "label": "EMI",
+      "image": "Queen_A_Kind_Of_Magic.png"
+    },
+    {
+      "title": "The Miracle",
+      "slug": "the-miracle",
+      "year": 1989,
+      "label": "Parlophone",
+      "image": "Queen_The_Miracle.png"
+    },
+    {
+      "title": "Innuendo",
+      "slug": "innuendo",
+      "year": 1991,
+      "label": "Parlophone, Hollywood",
+      "image": "Queen_Innuendo.png"
+    },
+    {
+      "title": "Made in Heaven",
+      "slug": "made-in-heaven",
+      "year": 1995,
+      "label": "Parlophone, Hollywood",
+      "image": "Queen_Made_in_Heaven.jpg"
+    }
+  ],
+  "songs": [
+    {
+      "album": "Queen",
+      "album_slug": "queen",
+      "title": "Keep Yourself Alive",
+      "writers": "Brian May",
+      "vocals": "Mercury with Roger Taylor and Brian May",
+      "length": "3:45"
+    },
+    {
+      "album": "Queen",
+      "album_slug": "queen",
+      "title": "Doing All Right",
+      "writers": "Brian May, Tim Staffell",
+      "vocals": "",
+      "length": "4:10"
+    },
+    {
+      "album": "Queen",
+      "album_slug": "queen",
+      "title": "Great King Rat",
+      "writers": "Freddie Mercury",
+      "vocals": "",
+      "length": "5:41"
+    },
+    {
+      "album": "Queen",
+      "album_slug": "queen",
+      "title": "My Fairy King",
+      "writers": "Freddie Mercury",
+      "vocals": "",
+      "length": "4:07"
+    },
+    {
+      "album": "Queen",
+      "album_slug": "queen",
+      "title": "Liar",
+      "writers": "Freddie Mercury",
+      "vocals": "",
+      "length": "6:24"
+    },
+    {
+      "album": "Queen",
+      "album_slug": "queen",
+      "title": "The Night Comes Down",
+      "writers": "Brian May",
+      "vocals": "",
+      "length": "4:24"
+    },
+    {
+      "album": "Queen",
+      "album_slug": "queen",
+      "title": "Modern Times Rock 'n' Roll",
+      "writers": "Roger Taylor",
+      "vocals": "Roger Taylor",
+      "length": "1:48"
+    },
+    {
+      "album": "Queen",
+      "album_slug": "queen",
+      "title": "Son and Daughter",
+      "writers": "Brian May",
+      "vocals": "",
+      "length": "3:19"
+    },
+    {
+      "album": "Queen",
+      "album_slug": "queen",
+      "title": "Jesus",
+      "writers": "Freddie Mercury",
+      "vocals": "",
+      "length": "3:45"
+    },
+    {
+      "album": "Queen",
+      "album_slug": "queen",
+      "title": "Seven Seas of Rhye",
+      "writers": "Freddie Mercury",
+      "vocals": "Instrumental",
+      "length": "1:15"
+    },
+    {
+      "album": "Queen II",
+      "album_slug": "queen-ii",
+      "title": "Procession",
+      "writers": "Brian May",
+      "vocals": "Instrumental",
+      "length": "1:12"
+    },
+    {
+      "album": "Queen II",
+      "album_slug": "queen-ii",
+      "title": "Father to Son",
+      "writers": "Brian May",
+      "vocals": "",
+      "length": "6:14"
+    },
+    {
+      "album": "Queen II",
+      "album_slug": "queen-ii",
+      "title": "White Queen (As It Began)",
+      "writers": "Brian May",
+      "vocals": "",
+      "length": "4:34"
+    },
+    {
+      "album": "Queen II",
+      "album_slug": "queen-ii",
+      "title": "Some Day One Day",
+      "writers": "Brian May",
+      "vocals": "Brian May",
+      "length": "4:23"
+    },
+    {
+      "album": "Queen II",
+      "album_slug": "queen-ii",
+      "title": "The Loser in the End",
+      "writers": "Roger Taylor",
+      "vocals": "Roger Taylor",
+      "length": "4:02"
+    },
+    {
+      "album": "Queen II",
+      "album_slug": "queen-ii",
+      "title": "Ogre Battle",
+      "writers": "Freddie Mercury",
+      "vocals": "",
+      "length": "4:10"
+    },
+    {
+      "album": "Queen II",
+      "album_slug": "queen-ii",
+      "title": "The Fairy Feller's Master-Stroke",
+      "writers": "Freddie Mercury",
+      "vocals": "",
+      "length": "2:40"
+    },
+    {
+      "album": "Queen II",
+      "album_slug": "queen-ii",
+      "title": "Nevermore",
+      "writers": "Freddie Mercury",
+      "vocals": "",
+      "length": "1:17"
+    },
+    {
+      "album": "Queen II",
+      "album_slug": "queen-ii",
+      "title": "The March of the Black Queen",
+      "writers": "Freddie Mercury",
+      "vocals": "Freddie Mercury with Roger Taylor",
+      "length": "6:33"
+    },
+    {
+      "album": "Queen II",
+      "album_slug": "queen-ii",
+      "title": "Funny How Love Is",
+      "writers": "Freddie Mercury",
+      "vocals": "",
+      "length": "2:50"
+    },
+    {
+      "album": "Queen II",
+      "album_slug": "queen-ii",
+      "title": "Seven Seas of Rhye",
+      "writers": "Freddie Mercury",
+      "vocals": "",
+      "length": "2:50"
+    },
+    {
+      "album": "Sheer Heart Attack",
+      "album_slug": "sheer-heart-attack",
+      "title": "Brighton Rock",
+      "writers": "Brian May",
+      "vocals": "Freddie Mercury with Brian May",
+      "length": "5:08"
+    },
+    {
+      "album": "Sheer Heart Attack",
+      "album_slug": "sheer-heart-attack",
+      "title": "Killer Queen",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "3:01"
+    },
+    {
+      "album": "Sheer Heart Attack",
+      "album_slug": "sheer-heart-attack",
+      "title": "Tenement Funster",
+      "writers": "Roger Taylor",
+      "vocals": "Roger Taylor",
+      "length": "2:48"
+    },
+    {
+      "album": "Sheer Heart Attack",
+      "album_slug": "sheer-heart-attack",
+      "title": "Flick of the Wrist",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "3:19"
+    },
+    {
+      "album": "Sheer Heart Attack",
+      "album_slug": "sheer-heart-attack",
+      "title": "Lily of the Valley",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "1:43"
+    },
+    {
+      "album": "Sheer Heart Attack",
+      "album_slug": "sheer-heart-attack",
+      "title": "Now I'm Here",
+      "writers": "Brian May",
+      "vocals": " ",
+      "length": "4:10"
+    },
+    {
+      "album": "Sheer Heart Attack",
+      "album_slug": "sheer-heart-attack",
+      "title": "In the Lap of the Gods",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "3:20"
+    },
+    {
+      "album": "Sheer Heart Attack",
+      "album_slug": "sheer-heart-attack",
+      "title": "Stone Cold Crazy",
+      "writers": "Mercury May Taylor John Deacon",
+      "vocals": " ",
+      "length": "2:12"
+    },
+    {
+      "album": "Sheer Heart Attack",
+      "album_slug": "sheer-heart-attack",
+      "title": "Dear Friends",
+      "writers": "Brian May",
+      "vocals": " ",
+      "length": "1:07"
+    },
+    {
+      "album": "Sheer Heart Attack",
+      "album_slug": "sheer-heart-attack",
+      "title": "Misfire",
+      "writers": "John Deacon",
+      "vocals": " ",
+      "length": "1:50"
+    },
+    {
+      "album": "Sheer Heart Attack",
+      "album_slug": "sheer-heart-attack",
+      "title": "Bring Back That Leroy Brown",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "2:13"
+    },
+    {
+      "album": "Sheer Heart Attack",
+      "album_slug": "sheer-heart-attack",
+      "title": "She Makes Me (Stormtrooper in Stilettoes)",
+      "writers": "Brian May",
+      "vocals": "Brian May",
+      "length": "4:08"
+    },
+    {
+      "album": "Sheer Heart Attack",
+      "album_slug": "sheer-heart-attack",
+      "title": "In the Lap of the Gods...Revisited",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "3:42"
+    },
+    {
+      "album": "A Night at the Opera",
+      "album_slug": "a-night-at-the-opera",
+      "title": "Death on Two Legs (Dedicated to...)",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "3:43"
+    },
+    {
+      "album": "A Night at the Opera",
+      "album_slug": "a-night-at-the-opera",
+      "title": "Lazing on a Sunday Afternoon",
+      "writers": "Mercury",
+      "vocals": " ",
+      "length": "1:08"
+    },
+    {
+      "album": "A Night at the Opera",
+      "album_slug": "a-night-at-the-opera",
+      "title": "I'm in Love with My Car",
+      "writers": "Roger Taylor",
+      "vocals": "Roger Taylor",
+      "length": "3:05"
+    },
+    {
+      "album": "A Night at the Opera",
+      "album_slug": "a-night-at-the-opera",
+      "title": "You're My Best Friend",
+      "writers": "John Deacon",
+      "vocals": " ",
+      "length": "2:50"
+    },
+    {
+      "album": "A Night at the Opera",
+      "album_slug": "a-night-at-the-opera",
+      "title": "39",
+      "writers": "Brian May",
+      "vocals": "Brian May",
+      "length": "3:30"
+    },
+    {
+      "album": "A Night at the Opera",
+      "album_slug": "a-night-at-the-opera",
+      "title": "Sweet Lady",
+      "writers": "Brian May",
+      "vocals": " ",
+      "length": "4:01"
+    },
+    {
+      "album": "A Night at the Opera",
+      "album_slug": "a-night-at-the-opera",
+      "title": "Seaside Rendezvous",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "2:13"
+    },
+    {
+      "album": "A Night at the Opera",
+      "album_slug": "a-night-at-the-opera",
+      "title": "The Prophet's Song",
+      "writers": "Brian May",
+      "vocals": " ",
+      "length": "8:21"
+    },
+    {
+      "album": "A Night at the Opera",
+      "album_slug": "a-night-at-the-opera",
+      "title": "Love of My Life",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "3:38"
+    },
+    {
+      "album": "A Night at the Opera",
+      "album_slug": "a-night-at-the-opera",
+      "title": "Good Company",
+      "writers": "Brian May",
+      "vocals": "Brian May",
+      "length": "3:26"
+    },
+    {
+      "album": "A Night at the Opera",
+      "album_slug": "a-night-at-the-opera",
+      "title": "Bohemian Rhapsody",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "5:55"
+    },
+    {
+      "album": "A Night at the Opera",
+      "album_slug": "a-night-at-the-opera",
+      "title": "God Save the Queen",
+      "writers": "Traditional; arranged by May",
+      "vocals": "Instrumental",
+      "length": "1:11"
+    },
+    {
+      "album": "A Day at the Races",
+      "album_slug": "a-day-at-the-races",
+      "title": "Tie Your Mother Down",
+      "writers": "Brian May",
+      "vocals": " ",
+      "length": "4:48"
+    },
+    {
+      "album": "A Day at the Races",
+      "album_slug": "a-day-at-the-races",
+      "title": "You Take My Breath Away",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "5:09"
+    },
+    {
+      "album": "A Day at the Races",
+      "album_slug": "a-day-at-the-races",
+      "title": "Long Away",
+      "writers": "Brian May",
+      "vocals": "Brian May",
+      "length": "3:34"
+    },
+    {
+      "album": "A Day at the Races",
+      "album_slug": "a-day-at-the-races",
+      "title": "The Millionaire Waltz",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "4:54"
+    },
+    {
+      "album": "A Day at the Races",
+      "album_slug": "a-day-at-the-races",
+      "title": "You and I",
+      "writers": "John Deacon",
+      "vocals": " ",
+      "length": "3:25"
+    },
+    {
+      "album": "A Day at the Races",
+      "album_slug": "a-day-at-the-races",
+      "title": "Somebody to Love",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "4:56"
+    },
+    {
+      "album": "A Day at the Races",
+      "album_slug": "a-day-at-the-races",
+      "title": "White Man",
+      "writers": "Brian May",
+      "vocals": " ",
+      "length": "4:59"
+    },
+    {
+      "album": "A Day at the Races",
+      "album_slug": "a-day-at-the-races",
+      "title": "Good Old-Fashioned Lover Boy",
+      "writers": "Freddie Mercury",
+      "vocals": "Freddie Mercury with Mike Stone",
+      "length": "2:54"
+    },
+    {
+      "album": "A Day at the Races",
+      "album_slug": "a-day-at-the-races",
+      "title": "Drowse",
+      "writers": "Roger Taylor",
+      "vocals": "Roger Taylor",
+      "length": "3:45"
+    },
+    {
+      "album": "A Day at the Races",
+      "album_slug": "a-day-at-the-races",
+      "title": "Teo Torriatte (Let Us Cling Together)",
+      "writers": "Brian May",
+      "vocals": " ",
+      "length": "5:54"
+    },
+    {
+      "album": "News of the World",
+      "album_slug": "news-of-the-world",
+      "title": "We Will Rock You",
+      "writers": "Brian May",
+      "vocals": " ",
+      "length": "2:01"
+    },
+    {
+      "album": "News of the World",
+      "album_slug": "news-of-the-world",
+      "title": "We Are the Champions",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "2:59"
+    },
+    {
+      "album": "News of the World",
+      "album_slug": "news-of-the-world",
+      "title": "Sheer Heart Attack",
+      "writers": "Roger Taylor",
+      "vocals": "Mercury and Roger Taylor",
+      "length": "3:26"
+    },
+    {
+      "album": "News of the World",
+      "album_slug": "news-of-the-world",
+      "title": "All Dead, All Dead",
+      "writers": "Brian May",
+      "vocals": "Brian May",
+      "length": "3:10"
+    },
+    {
+      "album": "News of the World",
+      "album_slug": "news-of-the-world",
+      "title": "Spread Your Wings",
+      "writers": "John Deacon",
+      "vocals": " ",
+      "length": "4:34"
+    },
+    {
+      "album": "News of the World",
+      "album_slug": "news-of-the-world",
+      "title": "Fight from the Inside",
+      "writers": "Roger Taylor",
+      "vocals": "Roger Taylor",
+      "length": "3:03"
+    },
+    {
+      "album": "News of the World",
+      "album_slug": "news-of-the-world",
+      "title": "Get Down, Make Love",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "3:51"
+    },
+    {
+      "album": "News of the World",
+      "album_slug": "news-of-the-world",
+      "title": "Sleeping on the Sidewalk",
+      "writers": "Brian May",
+      "vocals": "Brian May",
+      "length": "3:06"
+    },
+    {
+      "album": "News of the World",
+      "album_slug": "news-of-the-world",
+      "title": "Who Needs You",
+      "writers": "John Deacon",
+      "vocals": " ",
+      "length": "3:05"
+    },
+    {
+      "album": "News of the World",
+      "album_slug": "news-of-the-world",
+      "title": "It's Late",
+      "writers": "Brian May",
+      "vocals": " ",
+      "length": "6:26"
+    },
+    {
+      "album": "News of the World",
+      "album_slug": "news-of-the-world",
+      "title": "My Melancholy Blues",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "3:29"
+    },
+    {
+      "album": "Jazz",
+      "album_slug": "jazz",
+      "title": "Mustapha",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "3:03"
+    },
+    {
+      "album": "Jazz",
+      "album_slug": "jazz",
+      "title": "Fat Bottomed Girls",
+      "writers": "Brian May",
+      "vocals": "Freddie Mercury with Brian May",
+      "length": "4:14"
+    },
+    {
+      "album": "Jazz",
+      "album_slug": "jazz",
+      "title": "Jealousy",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "3:14"
+    },
+    {
+      "album": "Jazz",
+      "album_slug": "jazz",
+      "title": "Bicycle Race",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "3:04"
+    },
+    {
+      "album": "Jazz",
+      "album_slug": "jazz",
+      "title": "If You Can't Beat Them",
+      "writers": "John Deacon",
+      "vocals": " ",
+      "length": "4:15"
+    },
+    {
+      "album": "Jazz",
+      "album_slug": "jazz",
+      "title": "Let Me Entertain You",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "3:01"
+    },
+    {
+      "album": "Jazz",
+      "album_slug": "jazz",
+      "title": "Dead on Time",
+      "writers": "Brian May",
+      "vocals": " ",
+      "length": "3:23"
+    },
+    {
+      "album": "Jazz",
+      "album_slug": "jazz",
+      "title": "In Only Seven Days",
+      "writers": "John Deacon",
+      "vocals": " ",
+      "length": "2:30"
+    },
+    {
+      "album": "Jazz",
+      "album_slug": "jazz",
+      "title": "Dreamer's Ball",
+      "writers": "Brian May",
+      "vocals": " ",
+      "length": "3:30"
+    },
+    {
+      "album": "Jazz",
+      "album_slug": "jazz",
+      "title": "Fun It",
+      "writers": "Roger Taylor",
+      "vocals": "Roger Taylor with Freddie Mercury",
+      "length": "3:29"
+    },
+    {
+      "album": "Jazz",
+      "album_slug": "jazz",
+      "title": "Leaving Home Ain't Easy",
+      "writers": "Brian May",
+      "vocals": "Brian May",
+      "length": "3:15"
+    },
+    {
+      "album": "Jazz",
+      "album_slug": "jazz",
+      "title": "Don't Stop Me Now",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "3:29"
+    },
+    {
+      "album": "Jazz",
+      "album_slug": "jazz",
+      "title": "More of That Jazz",
+      "writers": "Roger Taylor",
+      "vocals": "Roger Taylor",
+      "length": "4:12"
+    },
+    {
+      "album": "The Game",
+      "album_slug": "the-game",
+      "title": "Play the Game",
+      "writers": "Freddie Mercury",
+      "vocals": "",
+      "length": "3:30"
+    },
+    {
+      "album": "The Game",
+      "album_slug": "the-game",
+      "title": "Dragon Attack",
+      "writers": "Brian May",
+      "vocals": "",
+      "length": "4:18"
+    },
+    {
+      "album": "The Game",
+      "album_slug": "the-game",
+      "title": "Another One Bites the Dust",
+      "writers": "John Deacon",
+      "vocals": "",
+      "length": "3:35"
+    },
+    {
+      "album": "The Game",
+      "album_slug": "the-game",
+      "title": "Need Your Loving Tonight",
+      "writers": "Deacon",
+      "vocals": "",
+      "length": "2:50"
+    },
+    {
+      "album": "The Game",
+      "album_slug": "the-game",
+      "title": "Crazy Little Thing Called Love",
+      "writers": "Freddie Mercury",
+      "vocals": "",
+      "length": "2:42"
+    },
+    {
+      "album": "The Game",
+      "album_slug": "the-game",
+      "title": "Rock It (Prime Jive)",
+      "writers": "Roger Taylor",
+      "vocals": "Roger Taylor with Freddie Mercury",
+      "length": "4:33"
+    },
+    {
+      "album": "The Game",
+      "album_slug": "the-game",
+      "title": "Don't Try Suicide",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "3:52"
+    },
+    {
+      "album": "The Game",
+      "album_slug": "the-game",
+      "title": "Sail Away Sweet Sister",
+      "writers": "Brian May",
+      "vocals": "Brian May with Freddie Mercury",
+      "length": "3:33"
+    },
+    {
+      "album": "The Game",
+      "album_slug": "the-game",
+      "title": "Coming Soon",
+      "writers": "Roger Taylor",
+      "vocals": "Freddie Mercury with Roger Taylor",
+      "length": "2:51"
+    },
+    {
+      "album": "The Game",
+      "album_slug": "the-game",
+      "title": "Save Me",
+      "writers": "Brian May",
+      "vocals": " ",
+      "length": "3:48"
+    },
+    {
+      "album": "Flash Gordon Soundtrack",
+      "album_slug": "flash-gordon",
+      "title": "Flash's Theme",
+      "writers": "Brian May",
+      "vocals": "Freddie Mercury and Brian May",
+      "length": "3:31"
+    },
+    {
+      "album": "Flash Gordon Soundtrack",
+      "album_slug": "flash-gordon",
+      "title": "In the Space Capsule (The Love Theme)",
+      "writers": "Roger Taylor",
+      "vocals": " ",
+      "length": "2:43"
+    },
+    {
+      "album": "Flash Gordon Soundtrack",
+      "album_slug": "flash-gordon",
+      "title": "Ming's Theme (In the Court of Ming the Merciless)",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "2:41"
+    },
+    {
+      "album": "Flash Gordon Soundtrack",
+      "album_slug": "flash-gordon",
+      "title": "The Ring (Hypnotic Seduction of Dale)",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "0:57"
+    },
+    {
+      "album": "Flash Gordon Soundtrack",
+      "album_slug": "flash-gordon",
+      "title": "Football Fight",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "1:28"
+    },
+    {
+      "album": "Flash Gordon Soundtrack",
+      "album_slug": "flash-gordon",
+      "title": "In the Death Cell (Love Theme Reprise)",
+      "writers": "Roger Taylor",
+      "vocals": " ",
+      "length": "2:25"
+    },
+    {
+      "album": "Flash Gordon Soundtrack",
+      "album_slug": "flash-gordon",
+      "title": "Execution of Flash",
+      "writers": "John Deacon",
+      "vocals": " ",
+      "length": "1:06"
+    },
+    {
+      "album": "Flash Gordon Soundtrack",
+      "album_slug": "flash-gordon",
+      "title": "The Kiss (Aura Resurrects Flash)",
+      "writers": "Freddie Mercury, Howard Blake",
+      "vocals": " ",
+      "length": "1:45"
+    },
+    {
+      "album": "Flash Gordon Soundtrack",
+      "album_slug": "flash-gordon",
+      "title": "Arboria (Planet of the Tree Men)",
+      "writers": "John Deacon",
+      "vocals": " ",
+      "length": "1:42"
+    },
+    {
+      "album": "Flash Gordon Soundtrack",
+      "album_slug": "flash-gordon",
+      "title": "Escape from the Swamp",
+      "writers": "Roger Taylor",
+      "vocals": " ",
+      "length": "1:43"
+    },
+    {
+      "album": "Flash Gordon Soundtrack",
+      "album_slug": "flash-gordon",
+      "title": "Flash to the Rescue",
+      "writers": "Brian May",
+      "vocals": "Freddie Mercury",
+      "length": "2:44"
+    },
+    {
+      "album": "Flash Gordon Soundtrack",
+      "album_slug": "flash-gordon",
+      "title": "Vultan's Theme (Attack of the Hawk Men)",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "1:13"
+    },
+    {
+      "album": "Flash Gordon Soundtrack",
+      "album_slug": "flash-gordon",
+      "title": "Battle Theme",
+      "writers": "Brian May",
+      "vocals": " ",
+      "length": "2:18"
+    },
+    {
+      "album": "Flash Gordon Soundtrack",
+      "album_slug": "flash-gordon",
+      "title": "The Wedding March (based on Bridal Chorus)",
+      "writers": "Richard Wagner (arr. May)",
+      "vocals": " ",
+      "length": "0:56"
+    },
+    {
+      "album": "Flash Gordon Soundtrack",
+      "album_slug": "flash-gordon",
+      "title": "Marriage of Dale and Ming (And Flash Approaching)",
+      "writers": "Brian May, Roger Taylor",
+      "vocals": "Freddie Mercury",
+      "length": "2:04"
+    },
+    {
+      "album": "Flash Gordon Soundtrack",
+      "album_slug": "flash-gordon",
+      "title": "Crash Dive on Mingo City",
+      "writers": "Brian May",
+      "vocals": " ",
+      "length": "1:00"
+    },
+    {
+      "album": "Flash Gordon Soundtrack",
+      "album_slug": "flash-gordon",
+      "title": "Flash's Theme Reprise (Victory Celebrations)",
+      "writers": "Brian May",
+      "vocals": "Freddie Mercury and May",
+      "length": "1:24"
+    },
+    {
+      "album": "Flash Gordon Soundtrack",
+      "album_slug": "flash-gordon",
+      "title": "The Hero",
+      "writers": "Brian May, Howard Blake",
+      "vocals": "Freddie Mercury",
+      "length": "3:31"
+    },
+    {
+      "album": "Hot Space",
+      "album_slug": "hot-space",
+      "title": "Staying Power",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "4:11"
+    },
+    {
+      "album": "Hot Space",
+      "album_slug": "hot-space",
+      "title": "Dancer",
+      "writers": "Brian May",
+      "vocals": " ",
+      "length": "3:49"
+    },
+    {
+      "album": "Hot Space",
+      "album_slug": "hot-space",
+      "title": "Back Chat",
+      "writers": "John Deacon",
+      "vocals": " ",
+      "length": "4:35"
+    },
+    {
+      "album": "Hot Space",
+      "album_slug": "hot-space",
+      "title": "Body Language",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "4:32"
+    },
+    {
+      "album": "Hot Space",
+      "album_slug": "hot-space",
+      "title": "Action This Day",
+      "writers": "Roger Taylor",
+      "vocals": "Freddie Mercury and Roger Taylor",
+      "length": "3:32"
+    },
+    {
+      "album": "Hot Space",
+      "album_slug": "hot-space",
+      "title": "Put Out the Fire",
+      "writers": "Brian May",
+      "vocals": "Freddie Mercury with Brian May",
+      "length": "3:19"
+    },
+    {
+      "album": "Hot Space",
+      "album_slug": "hot-space",
+      "title": "Life Is Real (Song for Lennon)",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "3:32"
+    },
+    {
+      "album": "Hot Space",
+      "album_slug": "hot-space",
+      "title": "Calling All Girls",
+      "writers": "Roger Taylor",
+      "vocals": " ",
+      "length": "3:51"
+    },
+    {
+      "album": "Hot Space",
+      "album_slug": "hot-space",
+      "title": "Las Palabras de Amor (The Words of Love)",
+      "writers": "Brian May",
+      "vocals": "Freddie Mercury with Brian May",
+      "length": "4:31"
+    },
+    {
+      "album": "Hot Space",
+      "album_slug": "hot-space",
+      "title": "Cool Cat",
+      "writers": "Freddie Mercury, John Deacon",
+      "vocals": " ",
+      "length": "3:29"
+    },
+    {
+      "album": "Hot Space",
+      "album_slug": "hot-space",
+      "title": "Under Pressure (with David Bowie)",
+      "writers": "Roger Taylor, Freddie Mercury, David Bowie, John Deacon, Brian May",
+      "vocals": "Freddie Mercury and David Bowie with Roger Taylor",
+      "length": "4:06"
+    },
+    {
+      "album": "The Works",
+      "album_slug": "the-works",
+      "title": "Radio Ga Ga",
+      "writers": "Roger Taylor",
+      "vocals": "",
+      "length": "5:48"
+    },
+    {
+      "album": "The Works",
+      "album_slug": "the-works",
+      "title": "Tear It Up",
+      "writers": "Brian May",
+      "vocals": "",
+      "length": "3:28"
+    },
+    {
+      "album": "The Works",
+      "album_slug": "the-works",
+      "title": "It's a Hard Life",
+      "writers": "Freddie Mercury",
+      "vocals": "",
+      "length": "4:08"
+    },
+    {
+      "album": "The Works",
+      "album_slug": "the-works",
+      "title": "Man on the Prowl",
+      "writers": "Freddie Mercury",
+      "vocals": "",
+      "length": "3:28"
+    },
+    {
+      "album": "The Works",
+      "album_slug": "the-works",
+      "title": "Machines (or 'Back to Humans')",
+      "writers": "Brian May, Roger Taylor",
+      "vocals": "",
+      "length": "5:10"
+    },
+    {
+      "album": "The Works",
+      "album_slug": "the-works",
+      "title": "I Want to Break Free",
+      "writers": "John Deacon",
+      "vocals": "",
+      "length": "3:20"
+    },
+    {
+      "album": "The Works",
+      "album_slug": "the-works",
+      "title": "Keep Passing the Open Windows",
+      "writers": "Freddie Mercury",
+      "vocals": "",
+      "length": "5:21"
+    },
+    {
+      "album": "The Works",
+      "album_slug": "the-works",
+      "title": "Hammer to Fall",
+      "writers": "Brian May",
+      "vocals": "",
+      "length": "4:28"
+    },
+    {
+      "album": "The Works",
+      "album_slug": "the-works",
+      "title": "Is This the World We Created...?",
+      "writers": "Brian May, Freddie Mercury",
+      "vocals": "",
+      "length": "2:13"
+    },
+    {
+      "album": "A Kind of Magic",
+      "album_slug": "a-kind-of-magic",
+      "title": "One Vision",
+      "writers": "Roger Taylor, Freddie Mercury, Brian May, John Deacon",
+      "vocals": "",
+      "length": "5:11"
+    },
+    {
+      "album": "A Kind of Magic",
+      "album_slug": "a-kind-of-magic",
+      "title": "A Kind of Magic",
+      "writers": "Roger Taylor",
+      "vocals": "",
+      "length": "4:24"
+    },
+    {
+      "album": "A Kind of Magic",
+      "album_slug": "a-kind-of-magic",
+      "title": "One Year of Love",
+      "writers": "John Deacon",
+      "vocals": "",
+      "length": "4:27"
+    },
+    {
+      "album": "A Kind of Magic",
+      "album_slug": "a-kind-of-magic",
+      "title": "Pain Is So Close to Pleasure",
+      "writers": "Freddie Mercury, John Deacon",
+      "vocals": "",
+      "length": "4:21"
+    },
+    {
+      "album": "A Kind of Magic",
+      "album_slug": "a-kind-of-magic",
+      "title": "Friends Will Be Friends",
+      "writers": "Freddie Mercury, John Deacon",
+      "vocals": "",
+      "length": "4:06"
+    },
+    {
+      "album": "A Kind of Magic",
+      "album_slug": "a-kind-of-magic",
+      "title": "Who Wants to Live Forever",
+      "writers": "Brian May",
+      "vocals": "Freddie Mercury and Brian May",
+      "length": "5:15"
+    },
+    {
+      "album": "A Kind of Magic",
+      "album_slug": "a-kind-of-magic",
+      "title": "Gimme the Prize (Kurgan's Theme)",
+      "writers": "Brian May",
+      "vocals": " ",
+      "length": "4:33"
+    },
+    {
+      "album": "A Kind of Magic",
+      "album_slug": "a-kind-of-magic",
+      "title": "Don't Lose Your Head",
+      "writers": "Roger Taylor",
+      "vocals": "Freddie Mercury with Joan Armatrading",
+      "length": "4:38"
+    },
+    {
+      "album": "A Kind of Magic",
+      "album_slug": "a-kind-of-magic",
+      "title": "Princes of the Universe",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "3:33"
+    },
+    {
+      "album": "The Miracle",
+      "album_slug": "the-miracle",
+      "title": "Party",
+      "writers": "Freddie Mercury, Brian May, John Deacon",
+      "vocals": "Freddie Mercury with Brian May",
+      "length": "2:24"
+    },
+    {
+      "album": "The Miracle",
+      "album_slug": "the-miracle",
+      "title": "Khashoggi's Ship",
+      "writers": "Freddie Mercury, Brian May, John Deacon, Roger Taylor",
+      "vocals": " ",
+      "length": "2:47"
+    },
+    {
+      "album": "The Miracle",
+      "album_slug": "the-miracle",
+      "title": "The Miracle",
+      "writers": "Freddie Mercury, John Deacon",
+      "vocals": " ",
+      "length": "5:02"
+    },
+    {
+      "album": "The Miracle",
+      "album_slug": "the-miracle",
+      "title": "I Want It All",
+      "writers": "Brian May",
+      "vocals": "Freddie Mercury with BrianMay",
+      "length": "4:41"
+    },
+    {
+      "album": "The Miracle",
+      "album_slug": "the-miracle",
+      "title": "The Invisible Man",
+      "writers": "Roger Taylor",
+      "vocals": "Freddie Mercury with Roger Taylor",
+      "length": "3:55"
+    },
+    {
+      "album": "The Miracle",
+      "album_slug": "the-miracle",
+      "title": "Breakthru",
+      "writers": "Freddie Mercury, Roger Taylor",
+      "vocals": "",
+      "length": "4:08"
+    },
+    {
+      "album": "The Miracle",
+      "album_slug": "the-miracle",
+      "title": "Rain Must Fall",
+      "writers": "Freddie Mercury, John Deacon",
+      "vocals": "",
+      "length": "4:20"
+    },
+    {
+      "album": "The Miracle",
+      "album_slug": "the-miracle",
+      "title": "Scandal",
+      "writers": "Brian May",
+      "vocals": "",
+      "length": "4:42"
+    },
+    {
+      "album": "The Miracle",
+      "album_slug": "the-miracle",
+      "title": "My Baby Does Me",
+      "writers": "Freddie Mercury, John Deacon",
+      "vocals": "",
+      "length": "3:22"
+    },
+    {
+      "album": "The Miracle",
+      "album_slug": "the-miracle",
+      "title": "Was It All Worth It",
+      "writers": "Freddie Mercury",
+      "vocals": "",
+      "length": "5:45"
+    },
+    {
+      "album": "Innuendo",
+      "album_slug": "innuendo",
+      "title": "Innuendo",
+      "writers": "Freddie Mercury, Roger Taylor",
+      "vocals": "",
+      "length": "6:31"
+    },
+    {
+      "album": "Innuendo",
+      "album_slug": "innuendo",
+      "title": "I'm Going Slightly Mad",
+      "writers": "Freddie Mercury, Peter Straker",
+      "vocals": "",
+      "length": "4:22"
+    },
+    {
+      "album": "Innuendo",
+      "album_slug": "innuendo",
+      "title": "Headlong",
+      "writers": "Brian May",
+      "vocals": "",
+      "length": "4:38"
+    },
+    {
+      "album": "Innuendo",
+      "album_slug": "innuendo",
+      "title": "I Can't Live with You",
+      "writers": "Brian May",
+      "vocals": "",
+      "length": "4:33"
+    },
+    {
+      "album": "Innuendo",
+      "album_slug": "innuendo",
+      "title": "Don't Try So Hard",
+      "writers": "Freddie Mercury",
+      "vocals": "",
+      "length": "3:39"
+    },
+    {
+      "album": "Innuendo",
+      "album_slug": "innuendo",
+      "title": "Ride the Wild Wind",
+      "writers": "Roger Taylor",
+      "vocals": "",
+      "length": "4:42"
+    },
+    {
+      "album": "Innuendo",
+      "album_slug": "innuendo",
+      "title": "All God's People",
+      "writers": "Mercury Mike Moran",
+      "vocals": "",
+      "length": "4:21"
+    },
+    {
+      "album": "Innuendo",
+      "album_slug": "innuendo",
+      "title": "These Are the Days of Our Lives",
+      "writers": "Roger Taylor",
+      "vocals": "",
+      "length": "4:15"
+    },
+    {
+      "album": "Innuendo",
+      "album_slug": "innuendo",
+      "title": "Delilah",
+      "writers": "Freddie Mercury",
+      "vocals": "",
+      "length": "3:35"
+    },
+    {
+      "album": "Innuendo",
+      "album_slug": "innuendo",
+      "title": "The Hitman",
+      "writers": "Freddie Mercury, Brian May, John Deacon",
+      "vocals": "",
+      "length": "4:56"
+    },
+    {
+      "album": "Innuendo",
+      "album_slug": "innuendo",
+      "title": "Bijou",
+      "writers": "Freddie Mercury, Brian May",
+      "vocals": "",
+      "length": "3:36"
+    },
+    {
+      "album": "Innuendo",
+      "album_slug": "innuendo",
+      "title": "The Show Must Go On",
+      "writers": "Brian May",
+      "vocals": "",
+      "length": "4:35"
+    },
+    {
+      "album": "Made in Heaven",
+      "album_slug": "made-in-heaven",
+      "title": "It's a Beautiful Day",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "2:32"
+    },
+    {
+      "album": "Made in Heaven",
+      "album_slug": "made-in-heaven",
+      "title": "Made in Heaven",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "5:25"
+    },
+    {
+      "album": "Made in Heaven",
+      "album_slug": "made-in-heaven",
+      "title": "Let Me Live",
+      "writers": "Freddie Mercury, Roger Taylor",
+      "vocals": "Mercury with Roger Taylor and Brian May",
+      "length": "4:45"
+    },
+    {
+      "album": "Made in Heaven",
+      "album_slug": "made-in-heaven",
+      "title": "Mother Love",
+      "writers": "Freddie Mercury, Brian May",
+      "vocals": "Mercury with May",
+      "length": "4:49"
+    },
+    {
+      "album": "Made in Heaven",
+      "album_slug": "made-in-heaven",
+      "title": "My Life Has Been Saved",
+      "writers": "John Deacon",
+      "vocals": " ",
+      "length": "3:15"
+    },
+    {
+      "album": "Made in Heaven",
+      "album_slug": "made-in-heaven",
+      "title": "I Was Born to Love You",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "4:49"
+    },
+    {
+      "album": "Made in Heaven",
+      "album_slug": "made-in-heaven",
+      "title": "Heaven for Everyone",
+      "writers": "Roger Taylor",
+      "vocals": " ",
+      "length": "5:36"
+    },
+    {
+      "album": "Made in Heaven",
+      "album_slug": "made-in-heaven",
+      "title": "Too Much Love Will Kill You",
+      "writers": "Brian May, Frank Musker, Elizabeth Lamers",
+      "vocals": " ",
+      "length": "4:20"
+    },
+    {
+      "album": "Made in Heaven",
+      "album_slug": "made-in-heaven",
+      "title": "You Don't Fool Me",
+      "writers": "Freddie Mercury, Roger Taylor",
+      "vocals": " ",
+      "length": "5:24"
+    },
+    {
+      "album": "Made in Heaven",
+      "album_slug": "made-in-heaven",
+      "title": "A Winter's Tale",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "3:49"
+    },
+    {
+      "album": "Made in Heaven",
+      "album_slug": "made-in-heaven",
+      "title": "It's a Beautiful Day (reprise)",
+      "writers": "Freddie Mercury",
+      "vocals": " ",
+      "length": "3:01"
+    },
+    {
+      "album": "Made in Heaven",
+      "album_slug": "made-in-heaven",
+      "title": "Yeah (hidden track)",
+      "writers": "Freddie Mercury",
+      "vocals": "Spoken word by Mercury",
+      "length": "0:04"
+    },
+    {
+      "album": "Made in Heaven",
+      "album_slug": "made-in-heaven",
+      "title": "13 (hidden track)",
+      "writers": "Brian May, Roger Taylor, David Richards",
+      "vocals": "Instrumental",
+      "length": "22:32"
+    }
+  ],
+  "live": [
+    {
+      "title": "Live Killers",
+      "year_recorded": 1979,
+      "year_released": 1979,
+      "label": "EMI"
+    },
+    {
+      "title": "Live Magic",
+      "year_recorded": 1986,
+      "year_released": 1986,
+      "label": "EMI"
+    },
+    {
+      "title": "At the Beeb",
+      "year_recorded": 1973,
+      "year_released": 1989,
+      "label": "Band of Joy"
+    },
+    {
+      "title": "Live at Wembley '86",
+      "year_recorded": 1986,
+      "year_released": 1992,
+      "label": "Parlophone, Hollywood"
+    },
+    {
+      "title": "Queen on Fire– Live at the Bowl",
+      "year_recorded": 1982,
+      "year_released": 2004,
+      "label": "Parlophone, Hollywood"
+    },
+    {
+      "title": "Queen Rock Montreal",
+      "year_recorded": 1981,
+      "year_released": 2007,
+      "label": "Parlophone, Hollywood"
+    },
+    {
+      "title": "Hungarian Rhapsody: Queen Live in Budapest",
+      "year_recorded": 1986,
+      "year_released": 2012,
+      "label": "Island, Hollywood"
+    },
+    {
+      "title": "Live at the Rainbow '74",
+      "year_recorded": 1974,
+      "year_released": 2014,
+      "label": "Virgin EMI, Hollywood"
+    },
+    {
+      "title": "A Night at the Odeon – Hammersmith 1975",
+      "year_recorded": 1975,
+      "year_released": 2015,
+      "label": "Virgin EMI, Hollywood"
+    },
+    {
+      "title": "On Air",
+      "year_recorded": "1973-1977",
+      "year_released": 2016,
+      "label": "Virgin EMI, Hollywood"
+    }
+  ],
+  "plus": [
+    {
+      "band": "Queen + Paul Rodgers",
+      "type": "Studio",
+      "name": "The Cosmos Rocks",
+      "year": 2008
+    },
+    {
+      "band": "Queen + Paul Rodgers",
+      "type": "Live",
+      "name": "Return of the Champions",
+      "year": 2005
+    },
+    {
+      "band": "Queen + Paul Rodgers",
+      "type": "Live",
+      "name": "Live in Ukraine",
+      "year": 2009
+    },
+    {
+      "band": "Queen + Adam Lambert",
+      "type": "Live",
+      "name": "Live in Japan",
+      "year": 2016
+    },
+    {
+      "band": "Queen + Adam Lambert",
+      "type": "Live",
+      "name": "Live Around the World",
+      "year": 2020
+    }
+  ],
+  "billboard": [
+    {
+      "title": "Bohemian Rhapsody",
+      "weeks_on_chart": 44,
+      "peak": 2
+    },
+    {
+      "title": "We Are The Champions",
+      "weeks_on_chart": 41,
+      "peak": 4
+    },
+    {
+      "title": "Another One Bites The Dust",
+      "weeks_on_chart": 31,
+      "peak": 1
+    },
+    {
+      "title": "Crazy Little Thing Called Love",
+      "weeks_on_chart": 22,
+      "peak": 1
+    },
+    {
+      "title": "Killer Queen",
+      "weeks_on_chart": 19,
+      "peak": 12
+    },
+    {
+      "title": "You're My Best Friend",
+      "weeks_on_chart": 16,
+      "peak": 16
+    },
+    {
+      "title": "Somebody To Love",
+      "weeks_on_chart": 15,
+      "peak": 13
+    },
+    {
+      "title": "Body Language",
+      "weeks_on_chart": 14,
+      "peak": 11
+    },
+    {
+      "title": "Radio Ga Ga",
+      "weeks_on_chart": 13,
+      "peak": 16
+    },
+    {
+      "title": "Bicycle Race/Fat Bottomed Girls",
+      "weeks_on_chart": 12,
+      "peak": 24
+    },
+    {
+      "title": "A Kind Of Magic",
+      "weeks_on_chart": 11,
+      "peak": 42
+    },
+    {
+      "title": "Need Your Loving Tonight",
+      "weeks_on_chart": 11,
+      "peak": 44
+    },
+    {
+      "title": "Flash's Theme Aka Flash",
+      "weeks_on_chart": 10,
+      "peak": 42
+    },
+    {
+      "title": "I Want It All",
+      "weeks_on_chart": 10,
+      "peak": 50
+    },
+    {
+      "title": "One Vision",
+      "weeks_on_chart": 10,
+      "peak": 61
+    },
+    {
+      "title": "Play The Game",
+      "weeks_on_chart": 9,
+      "peak": 42
+    },
+    {
+      "title": "I Want To Break Free",
+      "weeks_on_chart": 8,
+      "peak": 45
+    },
+    {
+      "title": "Calling All Girls",
+      "weeks_on_chart": 6,
+      "peak": 60
+    },
+    {
+      "title": "Tie Your Mother Down",
+      "weeks_on_chart": 6,
+      "peak": 49
+    },
+    {
+      "title": "It's Late",
+      "weeks_on_chart": 5,
+      "peak": 74
+    },
+    {
+      "title": "Don't Stop Me Now",
+      "weeks_on_chart": 4,
+      "peak": 86
+    },
+    {
+      "title": "It's A Hard Life",
+      "weeks_on_chart": 4,
+      "peak": 72
+    }
+  ],
+  "tour": [
+    {
+      "date": "10/4/2023",
+      "city": "Baltimore",
+      "country": "United States",
+      "venue": "CFG Bank Arena"
+    },
+    {
+      "date": "10/5/2023",
+      "city": "Baltimore",
+      "country": "United States",
+      "venue": "CFG Bank Arena"
+    },
+    {
+      "date": "10/8/2023",
+      "city": "Toronto",
+      "country": "Canada",
+      "venue": "Scotiabank Arena"
+    },
+    {
+      "date": "10/10/2023",
+      "city": "Detroit",
+      "country": "United States",
+      "venue": "Little Caesars Arena"
+    },
+    {
+      "date": "10/12/2023",
+      "city": "New York City",
+      "country": "United States",
+      "venue": "Madison Square Garden"
+    },
+    {
+      "date": "10/13/2023",
+      "city": "New York City",
+      "country": "United States",
+      "venue": "Madison Square Garden"
+    },
+    {
+      "date": "10/15/2023",
+      "city": "Boston",
+      "country": "United States",
+      "venue": "TD Garden"
+    },
+    {
+      "date": "10/16/2023",
+      "city": "Boston",
+      "country": "United States",
+      "venue": "TD Garden"
+    },
+    {
+      "date": "10/18/2023",
+      "city": "Philadelphia",
+      "country": "United States",
+      "venue": "Wells Fargo Center"
+    },
+    {
+      "date": "10/21/2023",
+      "city": "Austin",
+      "country": "United States",
+      "venue": "Circuit of the Americas"
+    },
+    {
+      "date": "10/23/2023",
+      "city": "Atlanta",
+      "country": "United States",
+      "venue": "State Farm Arena"
+    },
+    {
+      "date": "10/25/2023",
+      "city": "Nashville",
+      "country": "United States",
+      "venue": "Bridgestone Arena"
+    },
+    {
+      "date": "10/27/2023",
+      "city": "Saint Paul",
+      "country": "United States",
+      "venue": "Xcel Energy Center"
+    },
+    {
+      "date": "10/28/2023",
+      "city": "Saint Paul",
+      "country": "United States",
+      "venue": "Xcel Energy Center"
+    },
+    {
+      "date": "10/30/2023",
+      "city": "Chicago",
+      "country": "United States",
+      "venue": "United Center"
+    },
+    {
+      "date": "10/31/2023",
+      "city": "Chicago",
+      "country": "United States",
+      "venue": "United Center"
+    },
+    {
+      "date": "11/2/2023",
+      "city": "Dallas",
+      "country": "United States",
+      "venue": "American Airlines Center"
+    },
+    {
+      "date": "11/3/2023",
+      "city": "Dallas",
+      "country": "United States",
+      "venue": "American Airlines Center"
+    },
+    {
+      "date": "11/5/2023",
+      "city": "Denver",
+      "country": "United States",
+      "venue": "Ball Arena"
+    },
+    {
+      "date": "11/8/2023",
+      "city": "San Francisco",
+      "country": "United States",
+      "venue": "Chase Center"
+    },
+    {
+      "date": "11/9/2023",
+      "city": "San Francisco",
+      "country": "United States",
+      "venue": "Chase Center"
+    },
+    {
+      "date": "11/11/2023",
+      "city": "Los Angeles",
+      "country": "United States",
+      "venue": "BMO Stadium"
+    },
+    {
+      "date": "11/12/2023",
+      "city": "Los Angeles",
+      "country": "United States",
+      "venue": "BMO Stadium"
+    },
+    {
+      "date": "2/4/2024",
+      "city": "Nagoya",
+      "country": "Japan",
+      "venue": "Vantelin Dome"
+    },
+    {
+      "date": "2/7/2024",
+      "city": "Osaka",
+      "country": "Japan",
+      "venue": "Kyocera Dome"
+    },
+    {
+      "date": "2/10/2024",
+      "city": "Hokkaido",
+      "country": "Japan",
+      "venue": "Sapporo Dome"
+    },
+    {
+      "date": "2/13/2024",
+      "city": "Tokyo",
+      "country": "Japan",
+      "venue": "Tokyo Dome"
+    },
+    {
+      "date": "2/14/2024",
+      "city": "Tokyo",
+      "country": "Japan",
+      "venue": "Tokyo Dome"
+    }
+  ]
+}

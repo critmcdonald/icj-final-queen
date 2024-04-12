@@ -1,0 +1,29 @@
+{% extends '_templates/base.njk' %}
+
+{% block page_title %}Studio Albums{% endblock %}
+
+{% block page_description %}A list of the studio albums recorded by the rock band Queen{% endblock %}
+
+{% block content %}
+
+
+<div class="container">
+<h1>Intro for the albums</h1>
+<p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Obcaecati eligendi quod, perferendis rem voluptate, dolor voluptatem necessitatibus fugit, illo beatae exercitationem laboriosam quam quisquam cupiditate! Explicabo mollitia ea vel quisquam.</p>
+  <div class="row row-cols-sm-2 row-cols-md-3 row-cols-lg-4 justify-content-center">
+    {% for album in extras.studio %}
+      <div class="col">
+        <a href="albums/{{ album.slug}}.html">
+        <div class="card my-3">
+          <img src="img/discs/{{ album.image }}" class="card-img-top" alt="">
+          <div class="card-body">
+            <h5 class="card-title">{{ album.title }}</h5>
+          </div>
+        </div>
+        </a>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+
+{% endblock %}

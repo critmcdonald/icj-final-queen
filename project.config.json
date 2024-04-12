@@ -9,6 +9,16 @@
       "fileId": "1gDwO-32cgpBDn_0niV0iu6TqQTaRDr4nmSqnT53magY",
       "type": "sheet",
       "name": "bookstores"
+    },
+    {
+      "fileId": "1DgHbX1cD_TgAHsmXeZkq0s3WRe_VVr7M1ShMUx-_NoM",
+      "type": "doc",
+      "name": "members"
+    },
+    {
+      "fileId": "1pV4GG6q9IZ67iycVZG4YqvbMbPqpuyA1RU8ctTLgjh4",
+      "type": "sheet",
+      "name": "extras"
     }
   ],
   "to_bake": [
@@ -18,6 +28,13 @@
       "array": "books",
       "slug": "slug",
       "path": "books"
+    },
+    {
+      "template": "bake-albums",
+      "data": "extras",
+      "array": "studio",
+      "slug": "slug",
+      "path": "albums"
     }
   ]
 }

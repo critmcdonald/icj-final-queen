@@ -1,0 +1,48 @@
+{% extends '_templates/base.njk' %}
+
+{% set relative_path = "../" %}
+
+{% block page_title %}{{ title }}{% endblock %}
+
+{% block page_description %}{{ title }}{% endblock %}
+
+{% block content %}
+  <article class="container">
+    <div class="row">
+      <div class="col-sm-6 col-md-5 offset-lg-2 col-lg-3">
+          <img src="{{ relative_path}}img/discs/{{ image }}" alt="{{ title}}" class="img-fluid mb-4">
+      </div>
+      <div class="col-sm-6 col-md-7 col-lg-7">
+          <h1>{{ title }}</h1>
+          <p>{{ year }}</p>
+          <p>{{ label }}</p>
+      </div>
+    </div>
+    <div class="row">
+      <div class="offset-lg-2 col-lg-8">
+        <table class="table songs">
+          <thead>
+            <tr>
+              <th>Title</th>
+              <th>Writers</th>
+              <th>Vocals</th>
+              <th>Length</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for track in extras.songs %}
+              {% if track.album_slug == slug %}
+                <tr>
+                  <td><strong>{{ track.title }}</strong></td>
+                  <td>{{ track.writers }}</td>
+                  <td>{{ track.vocals }}</td>
+                  <td>{{ track.length }}</td>
+                </tr>
+              {% endif %}
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </article>
+{% endblock %}
