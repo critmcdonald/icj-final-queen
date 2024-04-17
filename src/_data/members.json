@@ -2,6 +2,7 @@
   "queen": [
     {
       "name": "Freddie Mercury",
+      "slug": "freddie-mercury",
       "instruments": "Vocals, keyboards",
       "tenure": "(1970–1991; his death)",
       "birthplace": "Stone Town, Zanzibar",
@@ -29,6 +30,7 @@
     },
     {
       "name": "Brian May",
+      "slug": "brian-may",
       "instruments": "Guitar, keyboards, vocals",
       "tenure": "(1970–present)",
       "birthplace": "Hampton, England",
@@ -56,6 +58,7 @@
     },
     {
       "name": "Roger Taylor",
+      "slug": "roger-taylor",
       "instruments": "Drums, guitar, keyboards, vocals",
       "tenure": "(1970–present)",
       "birthplace": "King's Lynn, England",
@@ -83,11 +86,13 @@
     },
     {
       "name": "John Deacon",
+      "slug": "john-deacon",
       "instruments": "Bass, guitar, keyboards",
       "tenure": "(1971–1997)",
       "birthplace": "Leicester, England",
       "birthdate": "8/19/1951",
-      "image": "",
+      "image": "john-deacon-color.jpg",
+      "imagebw": "john-deacon-bw.jpg",
       "bio": [
         {
           "type": "text",

@@ -35,6 +35,13 @@
       "array": "studio",
       "slug": "slug",
       "path": "albums"
+    },
+    {
+      "template": "bake-members",
+      "data": "members",
+      "array": "queen",
+      "slug": "slug",
+      "path": "members"
     }
   ]
 }

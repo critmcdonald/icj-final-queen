@@ -1,0 +1,29 @@
+{% extends '_templates/base.njk' %}
+
+{% set relative_path = "../" %}
+
+{% from '_macros/prose.njk' import prose %}
+
+{% block page_title %}{{ name }}{% endblock %}
+
+{% block page_description %}{{ name }}, a founding member of the band Queen{% endblock %}
+
+{% block content %}
+  <article class="container">
+    <div class="row">
+      <div class="col-sm-4">
+          <img src="{{ relative_path }}img/members/{{ image }}" alt="" class="img-fluid mb-4">
+      </div>
+      <div class="col-sm-8">
+          <h1>{{ name }}</h1>
+          <h2>{{ instruments }}</h2>
+          <ul>
+            <li>Tenure: {{ tenure }}</li>
+            <li>Birthplace: {{ birthplace }}</li>
+            <li>Birthdate: {{ birthdate }}</li>
+          </ul>
+          {{ prose(bio) }}
+      </div>
+    </div>
+  </article>
+{% endblock %}
