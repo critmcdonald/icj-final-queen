@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <!-- A Intro to Coding for Journalists class project -->
+  <head>
+    <title>Tour dates datatables</title>
+    <meta name="description" content="Default description">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="//cdn.datatables.net/2.0.7/css/dataTables.dataTables.min.css">
+    <script src="js/jquery.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/scripts.js"></script>
+    <script src="//cdn.datatables.net/2.0.7/js/dataTables.min.js"></script>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">Queen</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav">
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="studio-albums.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Studio albums
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="studio-albums.html">All</a></li>
+          
+            <li><a class="dropdown-item" href="albums/queen.html">Queen</a></li>
+          
+            <li><a class="dropdown-item" href="albums/queen-ii.html">Queen II</a></li>
+          
+            <li><a class="dropdown-item" href="albums/sheer-heart-attack.html">Sheer Heart Attack</a></li>
+          
+            <li><a class="dropdown-item" href="albums/a-night-at-the-opera.html">A Night at the Opera</a></li>
+          
+            <li><a class="dropdown-item" href="albums/a-day-at-the-races.html">A Day at the Races</a></li>
+          
+            <li><a class="dropdown-item" href="albums/news-of-the-world.html">News of the World</a></li>
+          
+            <li><a class="dropdown-item" href="albums/jazz.html">Jazz</a></li>
+          
+            <li><a class="dropdown-item" href="albums/the-game.html">The Game</a></li>
+          
+            <li><a class="dropdown-item" href="albums/flash-gordon-soundtrack.html">Flash Gordon Soundtrack</a></li>
+          
+            <li><a class="dropdown-item" href="albums/hot-space.html">Hot Space</a></li>
+          
+            <li><a class="dropdown-item" href="albums/the-works.html">The Works</a></li>
+          
+            <li><a class="dropdown-item" href="albums/a-kind-of-magic.html">A Kind of Magic</a></li>
+          
+            <li><a class="dropdown-item" href="albums/the-miracle.html">The Miracle</a></li>
+          
+            <li><a class="dropdown-item" href="albums/innuendo.html">Innuendo</a></li>
+          
+            <li><a class="dropdown-item" href="albums/made-in-heaven.html">Made in Heaven</a></li>
+          
+          </ul>
+        </li>
+        <li class="nav-item">
+          
+          <a class="nav-link" href="tour-dt.html" >Tour</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="queen-plus.html">Queen +</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+    <div id="jumbo" class="p-5 mb-4 bg-light">
+  <div class="container-fluid py-3 text-center">
+     <img src="img/queen-logo-white.png" alt="Queen logo" class="img-fluid">
+  </div>
+</div>
+
+    
+<div class="container">
+
+<h1 class="text-center">2023 Tour Dates</h1>
+  <table id="tour" class="table table-striped table-bordered">
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>City</th>
+        <th>Venue</th>
+      </tr>
+    </thead>
+    <tbody>
+    
+      <tr>
+        <td>10/4/2023</td>
+        <td>Baltimore</td>
+        <td>CFG Bank Arena</td>
+      </tr>
+    
+      <tr>
+        <td>10/5/2023</td>
+        <td>Baltimore</td>
+        <td>CFG Bank Arena</td>
+      </tr>
+    
+      <tr>
+        <td>10/8/2023</td>
+        <td>Toronto</td>
+        <td>Scotiabank Arena</td>
+      </tr>
+    
+      <tr>
+        <td>10/10/2023</td>
+        <td>Detroit</td>
+        <td>Little Caesars Arena</td>
+      </tr>
+    
+      <tr>
+        <td>10/12/2023</td>
+        <td>New York City</td>
+        <td>Madison Square Garden</td>
+      </tr>
+    
+      <tr>
+        <td>10/13/2023</td>
+        <td>New York City</td>
+        <td>Madison Square Garden</td>
+      </tr>
+    
+      <tr>
+        <td>10/15/2023</td>
+        <td>Boston</td>
+        <td>TD Garden</td>
+      </tr>
+    
+      <tr>
+        <td>10/16/2023</td>
+        <td>Boston</td>
+        <td>TD Garden</td>
+      </tr>
+    
+      <tr>
+        <td>10/18/2023</td>
+        <td>Philadelphia</td>
+        <td>Wells Fargo Center</td>
+      </tr>
+    
+      <tr>
+        <td>10/21/2023</td>
+        <td>Austin</td>
+        <td>Circuit of the Americas</td>
+      </tr>
+    
+      <tr>
+        <td>10/23/2023</td>
+        <td>Atlanta</td>
+        <td>State Farm Arena</td>
+      </tr>
+    
+      <tr>
+        <td>10/25/2023</td>
+        <td>Nashville</td>
+        <td>Bridgestone Arena</td>
+      </tr>
+    
+      <tr>
+        <td>10/27/2023</td>
+        <td>Saint Paul</td>
+        <td>Xcel Energy Center</td>
+      </tr>
+    
+      <tr>
+        <td>10/28/2023</td>
+        <td>Saint Paul</td>
+        <td>Xcel Energy Center</td>
+      </tr>
+    
+      <tr>
+        <td>10/30/2023</td>
+        <td>Chicago</td>
+        <td>United Center</td>
+      </tr>
+    
+      <tr>
+        <td>10/31/2023</td>
+        <td>Chicago</td>
+        <td>United Center</td>
+      </tr>
+    
+      <tr>
+        <td>11/2/2023</td>
+        <td>Dallas</td>
+        <td>American Airlines Center</td>
+      </tr>
+    
+      <tr>
+        <td>11/3/2023</td>
+        <td>Dallas</td>
+        <td>American Airlines Center</td>
+      </tr>
+    
+      <tr>
+        <td>11/5/2023</td>
+        <td>Denver</td>
+        <td>Ball Arena</td>
+      </tr>
+    
+      <tr>
+        <td>11/8/2023</td>
+        <td>San Francisco</td>
+        <td>Chase Center</td>
+      </tr>
+    
+      <tr>
+        <td>11/9/2023</td>
+        <td>San Francisco</td>
+        <td>Chase Center</td>
+      </tr>
+    
+      <tr>
+        <td>11/11/2023</td>
+        <td>Los Angeles</td>
+        <td>BMO Stadium</td>
+      </tr>
+    
+      <tr>
+        <td>11/12/2023</td>
+        <td>Los Angeles</td>
+        <td>BMO Stadium</td>
+      </tr>
+    
+      <tr>
+        <td>2/4/2024</td>
+        <td>Nagoya</td>
+        <td>Vantelin Dome</td>
+      </tr>
+    
+      <tr>
+        <td>2/7/2024</td>
+        <td>Osaka</td>
+        <td>Kyocera Dome</td>
+      </tr>
+    
+      <tr>
+        <td>2/10/2024</td>
+        <td>Hokkaido</td>
+        <td>Sapporo Dome</td>
+      </tr>
+    
+      <tr>
+        <td>2/13/2024</td>
+        <td>Tokyo</td>
+        <td>Tokyo Dome</td>
+      </tr>
+    
+      <tr>
+        <td>2/14/2024</td>
+        <td>Tokyo</td>
+        <td>Tokyo Dome</td>
+      </tr>
+    
+    </tbody>
+  </table>
+</div>
+<script>
+$(document).ready( function () {
+    $('#tour').DataTable();
+} );
+</script>
+
+
+    <footer>
+<p id="legal" class="center-block text-center">
+  <small>&copy;</small> <span class="copyright-year"></span>
+  A class project by First Last.
+</p>
+</footer>
+
+  </body>
+</html>

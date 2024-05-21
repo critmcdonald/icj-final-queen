@@ -1,0 +1,35 @@
+{% extends '_templates/base.njk' %}
+
+{% block page_title %}Discography{% endblock %}
+
+{% block page_description %}Original studio albums by Queen.{% endblock %}
+
+
+{% block content%}
+<div class="row justify-content-center">
+<h1 class="text-center">Image Carousel in a loop</h1>
+<p class="text-center">This adds the active class based on the first item in the loop.</p>
+<div class="col-sm-8 col-md-6 col-lg-4">
+<div class="container gallery mb-4">
+  <div id="carouselExampleFade" class="carousel slide carousel-fade">
+    <div class="carousel-inner">
+    {% for album in extras.studio %}
+      <div class="carousel-item {% if loop.first %}active{% endif %}">
+        <img src="img/discs/{{ album.image }}" class="d-block w-100" alt="...">
+      </div>
+    {% endfor %}
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</div>
+</div>
+</div>
+
+{% endblock %}

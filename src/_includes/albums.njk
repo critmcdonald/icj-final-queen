@@ -1,6 +1,6 @@
 <section id="albums">
   <h2 class="display-6 text-center">Studio albums</h2>
-  <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4 g-4  justify-content-center">
+  <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-4 g-4 justify-content-center">
     {% for album in extras.studio %}
     <div class="col">
      <a href="albums/{{ album.slug }}.html"><img src="img/discs/{{ album.image }}" class="rounded-3 mx-auto d-block border border-1" alt="{{ album.title }} cover"></a>
