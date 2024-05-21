@@ -19,9 +19,14 @@
 // @import "../../node_modules/bootstrap/scss/mixins";
 
 // Import partials
-@import 'nav';
+@import 'footer';
 @import 'detail';
+@import 'jumbotron';
 
 h3 {
   font-size: 1.5rem;
+}
+
+section#members, section#albums {
+  margin-top: 1rem;
 }

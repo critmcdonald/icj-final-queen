@@ -6,12 +6,6 @@
     </button>
     <div class="collapse navbar-collapse" id="navbarNavDropdown">
       <ul class="navbar-nav">
-        <li class="nav-item">
-          <a class="nav-link" href="#">Features</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">Pricing</a>
-        </li>
         <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle" href="{{ relative_path }}studio-albums.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
             Studio albums
@@ -22,6 +16,13 @@
             <li><a class="dropdown-item" href="{{ relative_path }}albums/{{ album.slug }}.html">{{ album.title }}</a></li>
           {% endfor %}
           </ul>
+        </li>
+        <li class="nav-item">
+          {# Trying to create active class but it isn't working #}
+          <a class="nav-link{% if page_title == 'Tour' %} active{% endif %}" href="{{ relative_path }}tour.html" {% if page_title == 'Tour' %}aria-current="page"{% endif %}>Tour</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{{ relative_path}}queen-plus.html">Queen +</a>
         </li>
       </ul>
     </div>
